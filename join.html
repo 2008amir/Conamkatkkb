@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlassCall — Join</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body class="dark">
+  <div class="app">
+    <header class="topbar card-dark">
+      <div class="brand-left"><img src="icons/icon-192.png" class="logo"/><div><h2>GlassCall — Join</h2></div></div>
+      <div class="top-actions"><div class="status" id="connection-status-join">Connecting...</div><div id="joiner-time-spent">Time: 00:00:00</div></div>
+    </header>
+
+    <main class="join-main card-dark">
+      <div class="join-entry">
+        <input id="room-id-input" placeholder="Room ID" class="input dark"/>
+        <input id="user-name-input" placeholder="Your name" class="input dark"/>
+        <button id="join-room-btn" class="btn primary">Join Class</button>
+      </div>
+
+      <div id="classroom-view" class="hidden classroom-view">
+        <video id="host-remote-video" autoplay playsinline class="remote-stream"></video>
+        <video id="joiner-local-video" autoplay muted playsinline class="local-preview"></video>
+        <div class="joiner-controls">
+          <button id="joiner-question-btn" class="btn">Raise Hand</button>
+          <button id="joiner-exit-class-btn" class="btn warn">Exit</button>
+        </div>
+        <div class="chat card-darker">
+          <div id="joiner-chat-messages" class="chat-messages"></div>
+          <textarea id="joiner-chat-input" placeholder="Message..."></textarea>
+          <button id="joiner-send-chat-btn" class="btn small">Send</button>
+        </div>
+      </div>
+    </main>
+    <footer class="foot card-dark">GlassCall — Join</footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

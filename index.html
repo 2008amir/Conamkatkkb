@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlassCall — Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body class="dark">
+  <div class="container center">
+    <header class="brandbar">
+      <div class="brand-left">
+        <img src="icons/icon-192.png" alt="GlassCall" class="logo">
+        <div class="brand-text">
+          <h1>GlassCall</h1>
+          <p class="subtitle">Dark Premium — Live Classroom</p>
+        </div>
+      </div>
+      <div class="brand-right">
+        <span class="status" id="connection-status-home">Connecting...</span>
+      </div>
+    </header>
+
+    <main class="home-card card-dark">
+      <h2>Create or Join a Class</h2>
+      <div class="home-actions">
+        <button id="newClassBtn" class="btn primary">＋ New Class</button>
+        <button id="openJoinBtn" class="btn">Join a Class</button>
+      </div>
+
+      <div id="classInfo" class="class-info hidden card-darker">
+        <p>Class ID: <span id="generatedRoomID" class="monos"></span></p>
+        <div class="share-row">
+          <button id="copyID" class="btn small">Copy ID</button>
+          <button id="shareClass" class="btn small">Share Link</button>
+          <button id="enterClass" class="btn small primary">Enter Class (Host)</button>
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <div class="quick-join card-darker">
+        <input id="quick-room-input" placeholder="Room ID" class="input dark"/>
+        <input id="quick-name-input" placeholder="Your name" class="input dark"/>
+        <button id="quick-join-btn" class="btn primary">Quick Join</button>
+      </div>
+    </main>
+
+    <footer class="foot">GlassCall • Dark Premium • Built for low-data networks</footer>
+  </div>
+
+  <script src="homepage.js"></script>
+</body>
+</html>

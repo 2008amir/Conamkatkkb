@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlassCall — Host</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body class="dark">
+  <div class="app">
+    <header class="topbar card-dark">
+      <div class="brand-left">
+        <img src="icons/icon-192.png" class="logo"/>
+        <div><h2>GlassCall — Host</h2><small id="host-sub">Live Lecture</small></div>
+      </div>
+      <div class="top-actions">
+        <div>Room: <span id="host-class-id">—</span></div>
+        <div id="host-time-spent">Time: 00:00:00</div>
+        <div class="status" id="connection-status">Connecting...</div>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="video-col card-dark">
+        <div class="host-controls">
+          <button id="start-stream-btn" class="btn primary">Start Streaming</button>
+          <button id="camera-switch-btn" class="btn">Switch Camera</button>
+          <button id="mute-self-btn" class="btn">Mute Self</button>
+          <button id="mute-all-btn" class="btn warn">Mute All</button>
+          <button id="unmute-all-btn" class="btn">Unmute All</button>
+          <button id="screen-share-btn" class="btn">Share Screen</button>
+          <button id="record-btn" class="btn">Record</button>
+        </div>
+        <video id="host-local-video" autoplay muted playsinline class="host-video"></video>
+        <div class="joiners-grid card-darker">
+          <h4>Joiners</h4>
+          <div id="joiners-container" class="joiners-container"></div>
+        </div>
+      </section>
+
+      <aside class="side-col card-dark">
+        <div class="panel card-darker">
+          <h4>Questions</h4>
+          <div id="active-questions-list"><p class="no-requests">No requests</p></div>
+        </div>
+
+        <div class="panel card-darker chat-panel">
+          <h4>Class Chat</h4>
+          <div id="chat-messages" class="chat-messages"></div>
+          <div class="chat-input"><input id="chat-input" placeholder="Message..."><button id="send-chat-btn" class="btn small">Send</button></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="card-dark foot">Host Controls • GlassCall</footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
